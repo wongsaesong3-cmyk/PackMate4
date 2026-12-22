@@ -2,7 +2,7 @@
   "name": "packmate4",
   "version": "1.0.0",
   "private": true,
-  "description": "PackMate4 snack packing calculator built with Capacitor and GitHub Actions",
+  "description": "PackMate4 snack packing calculator built without Android Studio",
   "scripts": {
     "cap:add:android": "npx cap add android",
     "cap:sync": "npx cap sync android"
