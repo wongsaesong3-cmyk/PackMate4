@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PackMate4</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-card">
+    <header class="app-header">
+      <div class="badge">⚡ PACKMATE4</div>
+      <h1>PackMate4</h1>
+      <p class="formula">จำนวนขนม = ถุง × ชิ้นต่อถุง (ช่วง 1–1,000)</p>
+    </header>
+
+    <section class="form-grid">
+      <div class="field">
+        <label for="bagInput">จำนวนถุง</label>
+        <div class="input-wrap">
+          <input id="bagInput" type="number" inputmode="numeric" min="1" max="1000" step="1" placeholder="เช่น 6" />
+          <span class="unit">ถุง</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="pieceInput">จำนวนชิ้นต่อถุง</label>
+        <div class="input-wrap">
+          <input id="pieceInput" type="number" inputmode="numeric" min="1" max="1000" step="1" placeholder="เช่น 9" />
+          <span class="unit">ชิ้น/ถุง</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button id="calcBtn" type="button" class="btn-primary">คำนวณ</button>
+      <button id="clearBtn" type="button" class="btn-secondary">ล้าง</button>
+    </section>
+
+    <section id="alertBox" class="alert hidden" role="alert"></section>
+
+    <section class="result-box" aria-live="polite">
+      <span class="result-label">ผลลัพธ์รวม</span>
+      <div id="resultValue" class="result-value">- ชิ้น</div>
+      <div id="resultDetail" class="result-detail">รอการคำนวณ</div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
