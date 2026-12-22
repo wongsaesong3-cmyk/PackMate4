@@ -1,0 +1,8 @@
+{
+  "appId": "com.packmate4.app",
+  "appName": "PackMate4",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
